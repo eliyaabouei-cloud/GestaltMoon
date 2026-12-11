@@ -10,6 +10,11 @@
   A MobileGestalt Tweak App For 26, iOS 27 — Unlock Your Device's Hidden Features Without A Jailbreak, Powered By The <strong>worse_query</strong> Sandbox Escape.
 </p>
 
+
+
+
+- **Tweaks** — GestaltMoon' Own Catalog Of 24 Tweaks: Dynamic Island, Always-On Display, Apple Intelligence, Stage Manager, Charge Limit, Action Button, Camera Control, iPadOS Mode, Device Spoofing, And More — Applied With GestaltMoon' Own In-Place MobileGestalt Write System, So Tweaks Persist Across Resprings & Reboots. The Catalog Is Organized Into Sections (All, Dynamic Island, Tweaks, Apple Intelligence, Add feature, Apply/Revert) The Dynamic Island Card Has A **Fix Status Bar!** Guide, The Subtype Picker Gains iPhone 14 Pro/Max 15 Pro Max 16 Pro/Max Air Duo, Menus And Features Play Soft Sound Effects (Toggle In Home), Section Switches Animate Smoothly And Every Toggle Plays A Tap/Swipe.wav Sound.)* *(v5.0 Adds A "Fix Apple Intelligence Here!" Guide Next To the Apple Intelligence Toggle
+
 > [!WARNING]  
 > Some Of The Tweaks Have The Potential To Brick Your Device!<br>Use At Your Own Risk.
 
