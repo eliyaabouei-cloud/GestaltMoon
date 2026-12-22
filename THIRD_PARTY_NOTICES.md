@@ -2,9 +2,9 @@
 
 My good ideas
 
-- **hotd0g** — Copyright (C) 2026 eliyaabouei-cloud (`xs max hype`), licensed under **GPL-3.0**.
+- **hotd0g** — Copyright (C) 2026 eliyaabouei-cloud (`XS Max Hype`), licensed under **GPL-3.0**.
   - https://github.com/eliyaabouei-cloud/hotd0g
-- **blobswap** — `eliyaabouei-cloud` / `xs max hype`, carrier-bookmark FileProvider identifier forging, licensed under **GPL-3.0**.
+- **blobswap** — `eliyaabouei-cloud` / `XS Max Hype`, carrier-bookmark FileProvider identifier forging, licensed under **GPL-3.0**.
   - https://github.com/eliyaabouei-cloud/blobswap
 - **Respringer** — `eliyaabouei-cloud` licensed under **GPL-3.0**.
   - https://github.com/eliyaabouei-cloud/Respringer
@@ -13,7 +13,7 @@ My good ideas
 
 ## ZIPFoundation
 
-[ZIPFoundation](https://github.com/weichsel/ZIPFoundation) is used to read keypad theme archives.
+[ZIPFoundation](https://github.com/eliyaabouei-cloud/ZIPFoundation) is used to read keypad theme archives.
 
 MIT License
 
