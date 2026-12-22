@@ -1,90 +1,81 @@
-<p align="right">
-  <img align="right" height="140" src="https://github.com/eliyaabouei-cloud/GestaltMoon/blob/main/GestaltMoon.png?raw=true" style="float: right;"/>
+<p align="center">
+  <img src="docs/icon-rounded.png" alt="GestaltMoon" width="112" height="112">
 </p>
 
-<div style="width: calc(100% - 180px);">
-  <h1 style="margin-bottom: 0;">GestaltMoon</h1>
-</div>
+<h1 align="center">GestaltMoon</h1>
 
 <p align="center">
-  A MobileGestalt Tweak App For 26, iOS 27 — Unlock Your Device's Hidden Features Without A Jailbreak, Powered By The <strong>worse_query</strong> Sandbox Escape.
+  <a href="https://github.com/eliyaabouei-cloud/GestaltMoon/releases/latest"><img src="https://img.shields.io/badge/version-1.8-blue" alt="Version"></a>
+  <a href="#install"><img src="https://img.shields.io/badge/iOS-26.0%2B-black?logo=apple" alt="Platform"></a>
+  <a href="https://github.com/eliyaabouei-clou/GestaltMoon"><img src="https://img.shields.io/badge/Swift-SwiftUI-orange?logo=swift" alt="SwiftUI"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-GPLv3-blue" alt="License"></a>
 </p>
 
+An iOS customization toolbox: custom app icons and themes, animated wallpapers, the Lock Screen passcode theme, Home Screen presets, badges, the status bar, hidden system tweaks, and the device restriction switches — all with automatic backups. **No jailbreak** — just pick a folder once to grant access. Requires **iOS 26.0 or later**.
 
+## Screenshots
 
+<table align="center">
+  <tr>
+    <td align="center"><img src="docs/screenshots/01-tools.png" alt="Tools" width="220"><br><b>Tools</b></td>
+    <td align="center"><img src="docs/screenshots/02-system-tweaks.png" alt="System Tweaks" width="220"><br><b>System Tweaks</b></td>
+    <td align="center"><img src="docs/screenshots/03-right-to-left.png" alt="Force right-to-left layout" width="220"><br><b>Right-to-left layout</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/04-status-bar.png" alt="Status Bar" width="220"><br><b>Status Bar</b></td>
+    <td align="center"><img src="docs/screenshots/05-call-recording-tones.png" alt="Call Recording Tones" width="220"><br><b>Call Recording Tones</b></td>
+    <td align="center"><img src="docs/screenshots/06-about.png" alt="About" width="220"><br><b>About</b></td>
+  </tr>
+</table>
 
-- **Tweaks** — GestaltMoon' Own Catalog Of 24 Tweaks: Dynamic Island, Always-On Display, Apple Intelligence, Stage Manager, Charge Limit, Action Button, Camera Control, iPadOS Mode, Device Spoofing, And More — Applied With GestaltMoon' Own In-Place MobileGestalt Write System, So Tweaks Persist Across Resprings & Reboots. The Catalog Is Organized Into Sections (All, Dynamic Island, Tweaks, Apple Intelligence, Add feature, Apply/Revert) The Dynamic Island Card Has A **Fix Status Bar!** Guide, The Subtype Picker Gains iPhone 14 Pro/Max 15 Pro Max 16 Pro/Max Air Duo, Menus And Features Play Soft Sound Effects (Toggle In Home), Section Switches Animate Smoothly And Every Toggle Plays A Tap/Swipe.wav Sound.)* *(v5.0 Adds A "Fix Apple Intelligence Here!" Guide Next To the Apple Intelligence Toggle
+## Features
 
-> [!WARNING]  
-> Some Of The Tweaks Have The Potential To Brick Your Device!<br>Use At Your Own Risk.
+| Tool | What it does |
+| --- | --- |
+| **Custom App Icons** | Set your own icon for any app, or apply full icon themes from a modern grid/list browser — online theme repos (paste your own JSON), your saved themes, or a theme folder named by bundle ID. Only themes apps you actually have installed, and you can leave Clock and Calendar untouched so their live icons keep animating. |
+| **Home Screen Presets** | Save your whole Home Screen — layout **and** the applied theme — under a name, then switch back to any saved look anytime. |
+| **Wallpapers** | Browse an animated wallpaper catalogue with live GIF previews, category tabs (Community / Apple), and sorting (Featured, Name, Newest, Contest winners). Add the ones you like, then apply the PosterBoard `.tendies` packs. Paste your own JSON feed too. |
+| **Passcode Theme** | Replace the Lock Screen passcode key artwork from a ZIP / `.passthm` set or an online passcode-theme repo. Remembers your selected theme, with automatic backup and one-tap restore. |
+| **Configuration Profiles** | Edit the device restriction and supervision switches (the `allow*` keys in `UserSettings.plist` and `CloudConfigurationDetails.plist`) with search. Originals are backed up; UserSettings changes apply after a reboot. |
+| **App Badges** | Set a custom number or text badge on any app, or clear all red badges at once. |
+| **Status Bar** | Override carrier name (dual-SIM), signal bars, clock text, battery %, Wi-Fi, and hide system icons. One-tap restore. |
+| **Camera** | Turn on hidden native Camera features (histogram, zoom PIP, shutter speed / white balance, dual video). |
+| **System Tweaks** | A big set of hidden preference toggles, grouped: **Liquid Glass** (glass dock, specular highlights, buttons, Lock Screen), **Animations** (icon fly-in), **Display** (external high refresh rate & VRR), **Safari** (unlimited tabs, auto dark mode), **Clipboard**, **Accessibility** (Music Haptics, Back Tap, AssistiveTouch), **Writing Direction** (force RTL / LTR), **AirDrop** (keep on Everyone), Dynamic Island, Lock Screen, Power, Date & Time, plus an **Experimental** group of iOS 27.3 keys you can try on any version. |
+| **Call Recording Tones** | Silence the call-recording start/stop beeps, with backup and restore. |
+| **Wallet Card Face** | Replace the artwork on your Wallet passes, with backup history and restore. |
+| **Shortcuts & Control Center** | Siri Shortcuts and Control Center buttons for clearing badges and refreshing SpringBoard. |
+| **Settings** | Switch between glass or colored tool icons, and change the app language — **English · العربية · 简体中文 · 繁體中文 · 日本語**. |
 
-**Features:**<br>
-&#45; Pocket Poster<br>
-&#45; MobileGestalt Editor<br>
-&#45; HouseArrest File Browser<br>
-&#45; AirLift<br>
+## Install
 
-## Supported iOS versions
+1. Download the IPA from [Releases](https://github.com/eliyaabouei-cloud/GestaltMoon/releases/latest) and sideload it (SideStore, AltStore, LiveContainer, or your own signing). No pairing file needed.
+2. On launch GestaltMoon automatically mints an MCM class-7 sandbox token for the MobileGestalt cache (`MCMExploit.swift`, ported from `main.swift`). That token is process-wide and lets the app read and write under `/private/var/containers/Shared/SystemGroup/systemgroup.com.apple.mobilegestaltcache/Library/Caches`.
+3. For the other tools, open **Tools → Access → Set Up Access** and pick any folder under **On My iPhone** (in Files). Only the folder's access token is used; its contents are never read.
 
-GestaltMoon Checks Your Exact iOS Version And Build At Launch — Only The Builds Below Are Supported, And Unsupported Devices Stop At An "Logs" screen instead of running with unknown keys. **iOS 26 Are Partially Supported** (HouseArrest); **iOS 27 is fully supported**:
+> The MCM token needs `com.apple.security.application-groups` in the signed entitlements (`group.com.hitori.GestaltMoon` in `GestaltMoon.entitlements`); the provisioning profile must grant that group. If no app group is available the app falls back to its own container, and then to the blobswap/hotd0g routes.
+>
+> MCM class-7 tokens are only issued for **MCM container paths** (the MobileGestalt SystemGroup cache, app data containers, app groups). It cannot replace the SiriActionsd route for raw paths such as `/private/var/mobile/Library`; those tools still require a signature whose `application-identifier` matches the bundle ID (or a wildcard profile). GestaltMoon now only tries MCM for container paths.
 
-| Version | Build | Support |
-| --- | --- | --- |
-| iOS 18.0 Beta 1 | 22A5282m | Partial (HouseArrest & AirLift) |
-| iOS 18.0 Beta 2 | 22A5297f | Partial (HouseArrest & AirLift) |
-| iOS 18.0 Beta 3 | 22A5307f | Partial (HouseArrest & AirLift) |
-| iOS 18.0 Beta 3 Update | 22A5307i | Partial (HouseArrest & AirLift) |
-| iOS 18.0 Beta 4 | 22A5316j | Partial (HouseArrest & AirLift) |
-| iOS 18.0 Beta 4 Update | 22A5316k | Partial (HouseArrest & AirLift) |
-| iOS 18.0 Beta 5 | 22A5326f | Partial (HouseArrest & AirLift) |
-| iOS 18.0 Beta 6 | 22A5338b | Partial (HouseArrest & AirLift) |
-| iOS 18.0 Beta 7 | 22A5346a | Partial (HouseArrest & AirLift) |
-| iOS 18.0 Beta 8 | 22A5350a | Partial (HouseArrest & AirLift) |
-| iOS 18.0 | 22A3354 | Partial (HouseArrest & AirLift) |
-| iOS 26.0 | 23A341 | Partial (HouseArrest & AirLift) |
-| iOS 26.0.1 | 23A355 | Partial (HouseArrest & AirLift) |
-| iOS 26.1 | 23B85 | Partial (HouseArrest & AirLift) |
-| iOS 26.2 | 23C55 | Partial (HouseArrest & AirLift) |
-| iOS 26.2.1 | 23C71 | Partial (HouseArrest & AirLift) |
-| iOS 26.3 | 23D127 | Partial (HouseArrest & AirLift) |
-| iOS 26.3.1 | 23D8133 | Partial (HouseArrest & AirLift) |
-| iOS 26.4 | 23E246 | Partial (HouseArrest & AirLift) |
-| iOS 26.4.1 | 23E254 | Partial (HouseArrest & AirLift) |
-| iOS 26.4.2 | 23E261 | Partial (HouseArrest & AirLift) |
-| iOS 26.5 | 23F77 | Partial (HouseArrest & AirLift) |
-| iOS 26.5.2 | 23F84 | Partial (HouseArrest & AirLift) |
-| iOS 26.6 | 23G71 | Partial (HouseArrest & AirLift) |
-| iOS 26.6.1 | 23G83 | Partial (HouseArrest & AirLift) |
-| iOS 26.6.2 | 23G90 | Partial (HouseArrest & AirLift) |
-| iOS 26.7.2 | 23H128 | Partial (HouseArrest & AirLift) |
-| iOS 27.0 Beta 1 | 24A5355q | Full |
-| iOS 27.0 Beta 2 | 24A5370h | Full |
-| iOS 27.0 Beta 3 | 24A5380h | Full |
-| iOS 27.0 Beta 4 | 24A5390f | Full |
-| iOS 27.0 Beta 5 | 24A5408d | Full |
-| iOS 27.0 Beta 6 | 24A5418b | Full |
-| iOS 27.0 Beta 7 | 24A5424a | Full |
-| iOS 27.0 Beta 8 | 24A5430a | Full |
-| iOS 27.0 RC | 24A435 | Full |
-| iOS 27.0 | 24A437 | Full |
-| iOS 27.0.1 | 24A446 | Full |
-| iOS 27.1 | 24B91034 | Full |
-| iOS 27.2 Beta 1 | 24B5084k | Full |
-| iOS 27.2 Beta 2 | 24B5089g | Full |
-| iOS 27.2 Beta 3 | 24B5099f | Full But Not PosterBoard & AirLift |
-| iOS 27.2 Beta 4 | 24B5110a | Full But Not PosterBoard & AirLift |
-| iOS 27.2 RC | 24B115 | Full But Not PosterBoard & AirLift |
-| iOS 27.2 | 24B119 | Full But Not PosterBoard & AirLift |
-| iOS 27.2.1 | 24B156 | Full But Not PosterBoard & AirLift |
-| iOS 27.3 Beta 1 | 24C5037i | Full But Not PosterBoard & AirLift |
+> When self-signing, make sure the app's Bundle ID matches your provisioning profile (or use a wildcard profile).
 
-**iOS 27.3 Beta 2 (24C5049d) And Later Are Not Supported.** The worse_query Sandbox Escape Is Patched In iOS 27.3 Beta 2; It Remains available On iOS 27.0–27.2.1 & iOS 27.3 Beta 1. Features That Depend On The Sandbox Escape, Including PosterBoard, Are Unavailable On iOS 27.3 Beta 2 & Later.
+## Troubleshooting
 
-**Known Issues:**<br>
-&#45; Tweaks May Disappear On Reboot<br>
-&#45; Disable Region Restrictions May Be Broken On Some Versions/Devices<br>
-&#45; iPadOS UI & Apple Intelligence May Not Work And/Or **Bootloop** You!<br>
+| Problem | Try this |
+| --- | --- |
+| A System Tweak didn't take effect | Apply it, open **Settings → Accessibility → Motion**, turn **Reduce Motion** on then off, then **reboot** your device. |
+| "Set Up Access" / folder keeps getting rejected | Pick a folder under **On My iPhone** in the Files app — not iCloud Drive or a third-party provider. |
+| Helper service refuses the connection (4097) / "Could not obtain access" | The build's signed `application-identifier` belongs to a different app than the bundle ID (`Settings → Access` shows the mismatch). Re-sign with a provisioning profile whose App ID matches `com.startech.gestaltmoon`, or a wildcard profile. The MCM token only covers MCM container paths such as the MobileGestalt cache. |
+| A custom icon shows up next to the original (duplicate) | Keep **Auto-hide original** on, then **Refresh SpringBoard** or reboot. Icons are only applied to apps you have installed. |
+| I want my original icons back | **Custom App Icons → Restore All & Original Layout**, or **Restore icon layout from backup**. |
+| The app is stuck in the wrong language | **Settings → Language**, choose a language, then quit and reopen the app. |
+| A change didn't stick after Apply | Reboot the device — some keys are only picked up on a fresh boot. |
+| A Configuration Profiles switch didn't change anything | **UserSettings** changes only apply after a full **reboot**. If you want the original state back, use **Restore original** in that editor. |
+| A wallpaper preview won't animate / the page feels heavy | Turn off **Animate previews** from the **⋯** menu in the wallpaper browser. |
+| Anything else | [Open an issue on GitHub](https://github.com/eliyaabouei-cloud/GestaltMoonGestaltMoon/issues). |
 
-**Credits:**<br>
-&#45; [forcequit](https://github.com/forcequitOS) For worse_query & bad_ query, The Sandbox Escapes Used By GestaltMoon<br>
-&#45; [Adnan.120hz](https://github.com/adnan120hz) For AirLift & Sound Effect And Mascots<br>
+## Support
+
+- **Report a bug / request a feature:** [GitHub Issues](https://github.com/eliyaabouei-cloud/GestaltMoon/issues)
+## License
+
+Released under the **GNU GPL v3**. See [LICENSE](LICENSE).
