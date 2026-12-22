@@ -4,7 +4,7 @@ My good ideas
 
 - **hotd0g** — Copyright (C) 2026 eliyaabouei-cloud (`XS Max Hype`), licensed under **GPL-3.0**.
   - https://github.com/eliyaabouei-cloud/hotd0g
-- **blobswap** — `eliyaabouei-cloud` / `XS Max Hype`, carrier-bookmark FileProvider identifier forging, licensed under **GPL-3.0**.
+- **blobswap** — `eliyaabouei-cloud` / `XS Max Hype`, carrier-bookmark FileProvider identifier forging
   - https://github.com/eliyaabouei-cloud/blobswap
 - **Respringer** — `eliyaabouei-cloud` licensed under **GPL-3.0**.
   - https://github.com/eliyaabouei-cloud/Respringer
