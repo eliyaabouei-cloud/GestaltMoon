@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://github.com/eliyaabouei-cloud/GestaltMoon/releases/latest"><img src="https://img.shields.io/badge/version-1.8-blue" alt="Version"></a>
   <a href="#install"><img src="https://img.shields.io/badge/iOS-26.0%2B-black?logo=apple" alt="Platform"></a>
-  <a href="https://github.com/eliyaabouei-clou/GestaltMoon"><img src="https://img.shields.io/badge/Swift-SwiftUI-orange?logo=swift" alt="SwiftUI"></a>
+  <a href="https://github.com/eliyaabouei-cloud/GestaltMoon"><img src="https://img.shields.io/badge/Swift-SwiftUI-orange?logo=swift" alt="SwiftUI"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-GPLv3-blue" alt="License"></a>
 </p>
 
