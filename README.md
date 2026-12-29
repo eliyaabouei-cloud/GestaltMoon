@@ -7,7 +7,7 @@
 <p align="center"><b>Your iPhone. Your look. No jailbreak required.</b></p>
 
 <p align="center">
-  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/source-8.0-blue" alt="Source version 8.0"></a>
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-9.0-blue" alt="Version 9.0"></a>
   <a href="#install"><img src="https://img.shields.io/badge/iOS-26.0%20%E2%80%93%2027.4%20beta%201-black?logo=apple" alt="Supports iOS 26.0 through 27.4 beta 1"></a>
   <a href="#install"><img src="https://img.shields.io/badge/jailbreak-not%20required-success" alt="No jailbreak required"></a>
   <a href="https://github.com/eliyaabouei-cloud/GestaltMoon"><img src="https://img.shields.io/badge/Swift-SwiftUI-orange?logo=swift" alt="SwiftUI"></a>
@@ -16,20 +16,20 @@
 
 **GestaltMoon is a no-jailbreak customization toolbox for your iPhone.** It brings wallpaper creation, app icons and themes, hidden system preference editors, per-app artwork and sounds, cache cleanup, status bar controls, and backups together in one SwiftUI app.
 
-Version **8.0** rebuilds the wallpaper suite, makes access automatic on more iOS versions, and adds native search and a set of new app tools. Source version **8.0** keeps those changes and automatically falls back from Terminus to hotd0g/Splork if Terminus cannot open on iOS 27.0–27.2.1. GestaltMoon supports **iOS 26.0 through 27.4 beta 1**, with automatic Terminus file access on iOS 27.0–27.2.1 and an automatic carrier setup on iOS 27.3+.
+Version **3.0** rebuilds the wallpaper suite, makes access automatic on more iOS versions, and adds native search and a set of new app tools. Source version **3.0.2** keeps those changes and automatically falls back from Terminus to hotd0g/Splork if Terminus cannot open on iOS 27.0–27.2.1. GestaltMoon supports **iOS 26.0 through 27.4 beta 1**, with automatic Terminus file access on iOS 27.0–27.2.1 and an automatic carrier setup on iOS 27.3+.
 
 See [the changelog](CHANGELOG.md) for every source change. In the app, open **Settings → What’s New** for highlights, the full release notes, and earlier releases.
 
 [Install](#install) · [What’s new](#whats-new-in-302) · [Screenshots](#screenshots) · [Features](#feature-tour) · [Access](#access-modes) · [Releases](#releases) · [Troubleshooting](#troubleshooting)
 
-## What’s new in 8.0
+## What’s new in 3.0.2
 
 - **Automatic Terminus fallback.** On **iOS 27.0–27.2.1 (24A/24B)**, if Terminus fails to open, GestaltMoon automatically switches to **hotd0g/blobswap file access** and **Splork’s legacy MobileGestalt cache token** in the same process. No relaunch or reinstall is needed, and a fresh launch tries Terminus again.
 - **One effective route everywhere.** File grants, direct I/O, UIKit/CSStore, MobileGestalt, TwitterGlass, Settings, and Test Access now all follow the active route. If the Terminus fallback also cannot discover a carrier, Settings → Access falls back to the **On My iPhone** folder picker instead of showing Terminus-only guidance.
-- **Better diagnostics.** A failed Terminus run is recorded in Session Log with the automatic switch to hotd0g/Splork. **Settings → Access → Test Access** retries Terminus, then probes the hotd0g carrier, XPC connection, Splork token, and representative system paths.
+- **Better diagnostics.** A failed Terminus run is recorded in Session Log with the automatic switch to hotd0g/Splork. **Settings → Access → Test Access** retries Terminus, then probes the hotd0g carrier, XPC connection, Splork token, and representative system paths. The report has a **Share Logs** button that exports the report, saved Terminus state, and the full Session Log in one file.
 - **Faster rebuilds.** The new [build-ipa.sh](scripts/build-ipa.sh) keeps a reusable DerivedData path, defaults to incremental Swift compilation, disables the index store, and skips dSYM generation. It also ad-hoc signs the widget and app with their entitlements before packaging. GitHub Actions uses the same script and caches its DerivedData plus Xcode's shared module caches between runs; the first cold build still compiles everything.
 
-## What’s new in 8.0
+## What’s new in 3.0
 
 - **Automatic access on iOS 27.** On **iOS 27.0–27.2.1 (24A/24B)**, Terminus runs automatically and issues sandbox tokens for `/` and `/private/var`, covering full file access and the MobileGestalt cache with no carrier folder. On **iOS 27.3–27.4 beta 1**, hotd0g creates its FileProvider carrier from a file in GestaltMoon’s own Documents, so there is no *On My iPhone* folder to pick. iOS 26 keeps hotd0g/blobswap and Splork.
 - **A rebuilt wallpaper suite.** **GestaltMoon Studio** gets a new layout for **Morph & Depth**, **Video Wallpaper**, and **Landscape Presets**. The Cloud gallery carries **Camlo Official, CAPlayground, and Nugget** channels plus built-in landscapes. Import accepts video and custom feeds, Vault previews and shares packs, and **Installed Wallpapers** shows the device’s actual Lock Screen and Home Screen snapshots and original HEIC artwork.
@@ -39,11 +39,11 @@ See [the changelog](CHANGELOG.md) for every source change. In the app, open **Se
 - **A more personal GestaltMoon.** The **Appearance & Themes** screen supports custom card and banner colors, opacity, a background photo, button styles, and glass tool icons. Settings has a new layout with **What’s New**, manual update checks under **App Source & Updates**, clearer backups, and a choice of reset options.
 - **13 languages.** English, العربية, 简体中文, 繁體中文, 日本語, Русский, Français, Deutsch, Español, हिन्दी, 한국어, Filipino, and Հայերեն.
 
-**8.0.1** resolves the newest installed `versions/<N>` PosterBoard snapshot, can save and share the original HEICs, shows real app names and icons in App Caches, restores the **Camlo Official** cloud channel, fully translates the new Wallpapers, Studio, Cloud, and Settings screens, and removes the Siri entitlement requirement from the hotd0g path.
+**3.0.1** resolves the newest installed `versions/<N>` PosterBoard snapshot, can save and share the original HEICs, shows real app names and icons in App Caches, restores the **Camlo Official** cloud channel, fully translates the new Wallpapers, Studio, Cloud, and Settings screens, and removes the Siri entitlement requirement from the hotd0g path.
 
 ## Screenshots
 
-<p align="center"><sub>Captured from GestaltMoon 8.0 in the light appearance.</sub></p>
+<p align="center"><sub>Captured from GestaltMoon 3.0 in the light appearance.</sub></p>
 
 <table align="center">
   <tr>
@@ -54,11 +54,11 @@ See [the changelog](CHANGELOG.md) for every source change. In the app, open **Se
   <tr>
     <td align="center"><img src="docs/screenshots/04-import.jpg" alt="Import wallpaper packs and videos from Files or a catalogue" width="220"><br><b>Import</b></td>
     <td align="center"><img src="docs/screenshots/05-vault.jpg" alt="Vault for saved wallpaper packs" width="220"><br><b>Vault</b></td>
-    <td align="center"><img src="docs/screenshots/06-settings.jpg" alt="GestaltMoon 8.0 Settings with personalization, access, language, and maintenance" width="220"><br><b>Settings</b></td>
+    <td align="center"><img src="docs/screenshots/06-settings.jpg" alt="GestaltMoon 3.0 Settings with personalization, access, language, and maintenance" width="220"><br><b>Settings</b></td>
   </tr>
   <tr>
     <td align="center"><img src="docs/screenshots/07-appearance.jpg" alt="Appearance and Themes with color themes, light and dark modes, cards, and banners" width="220"><br><b>Appearance &amp; Themes</b></td>
-    <td align="center"><img src="docs/screenshots/08-system-tweaks.jpg" alt="System Tweaks categories in GestaltMoon 8.0" width="220"><br><b>System Tweaks</b></td>
+    <td align="center"><img src="docs/screenshots/08-system-tweaks.jpg" alt="System Tweaks categories in GestaltMoon 3.0" width="220"><br><b>System Tweaks</b></td>
     <td align="center"><img src="docs/screenshots/09-uikit.jpg" alt="UIKit editor with readable option names and descriptions" width="220"><br><b>UIKit</b></td>
   </tr>
   <tr>
@@ -74,7 +74,7 @@ See [the changelog](CHANGELOG.md) for every source change. In the app, open **Se
 
 | Feature | What it does |
 | --- | --- |
-| **GestaltMoon Studio** | Create a **Morph & Depth** transition from two photos, turn a short clip into a moving **Video Wallpaper** for the Lock Screen, or start from a built-in **Landscape Preset**. The 8.0 layout puts creation tools and presets together. Save the result as a pack. |
+| **GestaltMoon Studio** | Create a **Morph & Depth** transition from two photos, turn a short clip into a moving **Video Wallpaper** for the Lock Screen, or start from a built-in **Landscape Preset**. The 3.0 layout puts creation tools and presets together. Save the result as a pack. |
 | **Cloud gallery** | Browse **Camlo Official**, **CAPlayground**, **Nugget Custom**, and **Apple Collections**, plus built-in landscapes. Search the wallpaper catalogue and download packs to Vault. |
 | **Import** | Add local `.tendies` and ZIP wallpaper packs, or videos, from Files. Queue files or save packs to Vault. The video loop setting and custom feeds live here. |
 | **Vault** | Preview and share saved packs, load landscape presets, and delete selected packs together. |
@@ -156,12 +156,13 @@ GestaltMoon picks its access route from the iOS version at launch. All routes ar
 | **27.3–27.4 beta 1** | **hotd0g + automatic carrier** | Automatic, no folder picker | A visible file in GestaltMoon’s own Documents supplies the FileProvider identifier. Splork and its App Group race are used only for the MobileGestalt cache. |
 | **iOS 26** | **hotd0g/blobswap + Splork** | Automatic when available; folder fallback | Same automatic carrier discovery, with the legacy Splork MobileGestalt cache route. Pick a folder under **On My iPhone** only if automatic setup fails. |
 
-- **Bundled Terminus:** Terminus uses an Ed25519-signed offset profile for the exact `hw.machine` and build, fetched from the upstream profile service and cached under `Library/Caches/offsets_profiles`. Unsigned, invalid, or mismatched profiles are rejected. See [Terminus device support](docs/terminus-device-support.md). The kernel backend, account bridge, sandbox-token issuance, and automatic hotd0g fallback all live under `Sources/Access/Terminus`.
-- **Automatic fallback:** A failed Terminus run—whether initialization fails, the signed profile cannot be used, or the unfinished-attempt limit is reached—latches hotd0g/blobswap and Splork as the process route. File and MobileGestalt code check that effective route instead of retrying Terminus on every operation. **Test Access** is the explicit retry point; if it fails again, the fallback stays active.
-- **Terminus notes:** The first run for a new machine/build may need network access to download the signed profile. Sandbox tokens are cached privately per boot; two unfinished attempts disable Terminus until `Documents/.terminus_attempts` is deleted from Files. Terminus provides sandbox file access, **not** uid 0/root, so root-owned paths can still be denied by Unix permissions.
-- **Terminus RemoteCall tools:** While Terminus is the active route, the Tools tab adds Terminus-only **SpringBoard Tweaks** (5 App Dock, Hide Labels, Terminus Remote Tweaks) and **App Tweaks** (3 App Bypass, Font Overwrite, SnowBoard Lite). The SpringBoard actions use Terminus's RemoteCall session and reset after SpringBoard restarts. Font Overwrite uses kernel access to write the read-only font file and keeps a backup of the original; 3 App Bypass removes the free-profile xattr and uses the kernel ownership fallback when needed. SnowBoard Lite imports `.theme` ZIPs or folders, applies their IconBundles icons through GestaltMoon's icon engine, and honors `HideLabels` from `IconOptions.plist`. These sections disappear if Terminus falls back to hotd0g/Splork.
+- **Bundled Terminus:** Terminus now uses Cyanide's integration of the upstream Terminus ANE engine. Only exact machine/build pairs in Cyanide's iOS 27 target table are admitted. The first run downloads and caches the exact kernelcache, recovers KASLR, and then establishes the ANE persistent carrier. A13 targets use the 39-bit Legacy RemoteCall; newer targets use the 42-bit session path. See [Terminus device support](docs/terminus-device-support.md). The kernel backend, account bridge, sandbox-token issuance, and automatic hotd0g fallback all live under `Sources/Access/Terminus`.
+- **Automatic fallback:** A failed Terminus run—whether the target is unsupported, the kernelcache is unavailable, initialization fails, or the unfinished-attempt limit is reached—latches hotd0g/blobswap and Splork as the process route. iOS 27.3 and builds without a Terminus target never start the ANE chain. File and MobileGestalt code check that effective route instead of retrying Terminus on every operation. The launch path retries Terminus once automatically before using the fallback. **Test Access** is also the explicit retry path: it clears the unfinished-run guard and tries Terminus again.
+- **Automatic full access at launch:** GestaltMoon starts the route for the current iOS version immediately, then performs the old Test Access setup in the background: open the hotd0g carrier and XPC connection, grant Library, FrontBoard, Caches, SplashBoard, CallServices, app data/bundle containers and shared app groups, and warm the Terminus kernel backend when Terminus is active. System Caches, App Launch Images, App Sounds and Call Recording Tones wait for that setup instead of requiring a manual Test Access press.
+- **Terminus notes:** The first run for a new machine/build may need network access to download the exact kernelcache. Sandbox tokens are cached privately per boot. If two Terminus starts in the same app build do not finish, automatic starts pause until the next app update or an explicit **Test Access** retry; the old manual `Documents/.terminus_attempts` lockout is retired. Terminus provides sandbox file access, **not** uid 0/root, so root-owned paths can still be denied by Unix permissions.
+- **Terminus RemoteCall tools:** While Terminus is the active route, the Tools tab adds Terminus-only **SpringBoard Tweaks** (5 App Dock, Hide Labels, Terminus Remote Tweaks, Terminus Extras) and **App Tweaks** (3 App Bypass, Font Overwrite, SnowBoard Lite). The SpringBoard actions use Terminus's RemoteCall session and reset after SpringBoard restarts. Font Overwrite uses kernel access to write the read-only font file and keeps a backup of the original; 3 App Bypass removes the free-profile xattr and uses the kernel ownership fallback when needed. SnowBoard Lite imports `.theme` ZIPs or folders, applies their IconBundles icons through GestaltMoon's icon engine, and honors `HideLabels` from `IconOptions.plist`. Terminus Extras adds Cyanide's SBCustomizer, App Switcher Grid, iPad Dock, Locked App Previews, StatBar, NSBar, NiceBar Lite, Hide Home Bar and JIT Enabler. These sections disappear if Terminus falls back to hotd0g/Splork.
 - **Storage-class folders:** `Library/WebClips` (custom icons) is guarded by a sandbox storage class that Terminus tokens do not open. GestaltMoon requests it through the hotd0g helper service even while Terminus is active, so Icon Themes may set up the automatic carrier, or ask for an **On My iPhone** folder, on iOS 27.0–27.2.1 as well. See `docs/webclips-storage-class.md`.
-- **MobileGestalt and the App Group:** On the Splork path, MobileGestalt tools need `com.apple.security.application-groups` with `group.com.startech.GestaltMoon` in the signed entitlements and the provisioning profile must grant that group. The App Group-free MobileGestalt write routes tested on iOS 27.3 (legacy class-13 and class-2 container queries, direct LocalStorage `fid`, and the MobileHouseArrest code-signing identity) are patched or denied. If no safe App Group is available, MobileGestalt access stays blocked rather than risking app data. See [the iOS 27.3 App Group test notes](docs/27.3-app-group-test-notes.md).
+- **MobileGestalt and the App Group:** On the Splork path, MobileGestalt tools need `com.apple.security.application-groups` with `group.com.startech.gestaltmoon` in the signed entitlements and the provisioning profile must grant that group. The App Group-free MobileGestalt write routes tested on iOS 27.3 (legacy class-13 and class-2 container queries, direct LocalStorage `fid`, and the MobileHouseArrest code-signing identity) are patched or denied. If no safe App Group is available, MobileGestalt access stays blocked rather than risking app data. See [the iOS 27.3 App Group test notes](docs/27.3-app-group-test-notes.md).
 - **Faster Splork launches:** On iOS 27.3–27.4 beta 1 the App Group race for the MobileGestalt cache no longer blocks app launch. It warms in the background after the UI appears and is still acquired on demand when a MobileGestalt tool opens.
 - **Siri is no longer required:** iOS 27.3 tests confirmed that the hotd0g connection and the App Group parent grant do not need `com.apple.developer.siri` or the VoiceShortcuts mach-lookup exception. `GestaltMoon.entitlements` declares neither. The App Group still is required for the MobileGestalt tools.
 - **Scope:** The Splork token covers the MobileGestalt cache; it does not grant arbitrary raw paths such as `/private/var/mobile/Library`. Those paths still need a signature whose `application-identifier` matches the bundle ID (or a wildcard profile), or the Terminus route. On iOS 27.3+, `Test Access` checks `/Applications` in addition to the protected data paths.
@@ -213,9 +214,9 @@ DERIVED_DATA_PATH=/tmp/GestaltMoonDD IPA_PATH=/tmp/GestaltMoon.ipa ./scripts/bui
 | --- | --- |
 | A System Tweak didn’t take effect | Apply it, open **Settings → Accessibility → Motion**, turn **Reduce Motion** on and then off, and **reboot** the device. |
 | The folder picker rejects a folder, or “Set Up Access” keeps appearing | On iOS 27.3+ GestaltMoon normally creates its carrier from Documents automatically, so no folder is needed. On iOS 26 or if setup falls back to the picker, choose a folder under **On My iPhone** in Files — not iCloud Drive or a third-party provider. On iOS 27.0–27.2.1, Terminus normally replaces the folder route; if Terminus fails, the automatic hotd0g fallback uses the same carrier setup. |
-| Helper service refuses the connection (4097) / “Could not obtain access” | Check **Settings → Access**. The signed `application-identifier` may not match the bundle ID. Re-sign with a provisioning profile whose App ID matches `com.startech.GestaltMoon`, or a wildcard profile. `com.apple.developer.siri` and the VoiceShortcuts mach-lookup exception are no longer required. |
+| Helper service refuses the connection (4097) / “Could not obtain access” | Check **Settings → Access**. The signed `application-identifier` may not match the bundle ID. Re-sign with a provisioning profile whose App ID matches `com.startech.gestaltmoon`, or a wildcard profile. `com.apple.developer.siri` and the VoiceShortcuts mach-lookup exception are no longer required. |
 | MobileGestalt access fails on iOS 27.3+ | The Splork race needs a signed, usable App Group and a matching application-identifier. Check **Settings → Access**. Under LiveContainer, add an empty extra App Group, import a MobileGestalt scope token, or install standalone. |
-| Terminus access fails on iOS 27.0–27.2.1 | GestaltMoon automatically switches to hotd0g/Splork when Terminus cannot open. Open **Settings → Access → Test Access** to retry Terminus and see both route results. The first run for a new machine/build may need network access for the signed profile. If two unfinished runs disabled Terminus, delete `Documents/.terminus_attempts` from Files to try again, or keep using the automatic fallback. If the fallback asks for a carrier, pick any folder under **On My iPhone**. Terminus grants file access, not root; Unix permissions still apply to root-owned paths. |
+| Terminus access fails on iOS 27.0–27.2.1 | GestaltMoon automatically switches to hotd0g/Splork when Terminus cannot open. Open **Settings → Access → Test Access** to retry Terminus and see both route results. Test Access also clears the unfinished-run guard if two Terminus starts in the same app build were interrupted. The first run for a new machine/build may need network access for the signed profile. If the fallback asks for a carrier, pick any folder under **On My iPhone**. Terminus grants file access, not root; Unix permissions still apply to root-owned paths. |
 | A custom icon shows up next to the original | Keep **Auto-hide original** on, then **Refresh SpringBoard** or reboot. Only installed apps are themed. |
 | I want my original icons back | Open **Themes → Icon Themes → Restore All & Original Layout**, or use **Restore icon layout from backup**. |
 | The app is stuck in the wrong language | Go to **Settings → Language**, choose a language, quit GestaltMoon, and reopen it. |
@@ -225,35 +226,33 @@ DERIVED_DATA_PATH=/tmp/GestaltMoonDD IPA_PATH=/tmp/GestaltMoon.ipa ./scripts/bui
 | Installed Wallpapers is empty or misses an original | Apply or install a wallpaper, then reopen **Wallpapers → Installed Wallpapers** to rescan. GestaltMoon selects the newest `versions/<N>` snapshot rather than assuming `versions/0`. |
 | Anything else | [Open an issue on GitHub](https://github.com/eliyaabouei-cloud/GestaltMoon/issues). |
 
-## Support
-
-- **Donate:** [paypal.me/startechs](https://www.paypal.me/startechs) — optional and always appreciated.
-- **Report a bug or request a feature:** [GitHub Issues](https://github.com/eliyaabouei-cloud/GestaltMoon/issues)
-- **Chat and updates:** [Discord](https://discord.gg/RXvDMtuXsD)
-- **Source changes:** [CHANGELOG.md](CHANGELOG.md)
-
 ## Credits
 
-- [huami1314 — Facet (base project)](https://github.com/huami1314/Facet)
-- [lostfnm / Simon Münch — hotd0g](https://github.com/lostfnm/hotd0g)
+- [eliyaabouei-cloud — Facet (base project)](https://github.com/eliyaabouei-cloud/Facet)
+- [eliyaabouei-cloud — hotd0g](https://github.com/eliyaabouei-cloud/hotd0g)
 - Splork — hotd0g fork; unified MobileGestalt cache token/App Group race
-- [huami1314 — GestaltX](https://github.com/huami1314/GestaltX) — unified MobileGestalt token route and capability key mappings
-- [forcequitOS/worse_query](https://github.com/forcequitOS/worse_query) — App Group container query / legacy symlink technique
-- [kolbicz — WQ Files](https://github.com/kolbicz/WQFiles) — LaunchServices container/name lookup and cache-cleaner reference
+- [eliyaabouei-cloud — GestaltX](https://github.com/eliyaabouei-cloud/GestaltX) — unified MobileGestalt token route and capability key mappings
+- [eliyaabouei-cloud/worse_query](https://github.com/eliyaabouei-cloud/worse_query) — App Group container query / legacy symlink technique
+- [eliyaabouei-cloud — WQ Files](https://github.com/eliyaabouei-cloud/WQFiles) — LaunchServices container/name lookup and cache-cleaner reference
 - Terminus — 0xjohnny, ecc521, forcequitOS, and the Terminus team; ANE kernel read/write, KASLR/patchfinder, sandbox tokens, and the SpringBoard RemoteCall demo
 - FilzaJailed27 — Terminus bridge and sandbox-escape reference
 - libgrabkernel2 — Alfie CG (MIT); partial — Dhinak G (MIT), bundled with Terminus
-- [rooootdev — blobswap](https://github.com/rooootdev/blobswap)
-- [rooootdev — NeoSpring](https://github.com/rooootdev/neospring)
-- [rooootdev — Lara](https://github.com/rooootdev/lara) — 5 App Dock, 3 App Bypass, Font Overwrite, and Hide Labels reference
-- [Ping-2o — lara-f2](https://github.com/Ping-2o/lara-f2) — signed-profile F2/ANE kernel stack, Terminus runtime, TaskRop RemoteCall, VM-map/APFS file helpers, and SnowBoard IconBundles reference. The adapted sources under `Sources/Access/Terminus` remain AGPL-8.0-only.
-- [LinkPass888 — AirBeep](https://github.com/LinkPass888/AirBeep)
-- [leminlimez — Nugget](https://github.com/leminlimez/Nugget)
+- [eliyaabouei-cloud — blobswap](https://github.com/eliyaabouei-cloud/blobswap)
+- [eliyaabouei-cloud — NeoSpring](https://github.com/eliyaabouei-cloud/Respringer)
+- [eliyaabouei-cloud — Lara](https://github.com/eliyaabouei-cloud/lara) — 5 App Dock, 3 App Bypass, Font Overwrite, and Hide Labels reference
+- [eliyaabouei-cloud — lara-f2](https://github.com/eliyaabouei-cloud/lara-f2) — the SpringBoard clock-format, grid, rotation, debug-overlay and HUD tweak behaviour retained in GestaltMoon
+- [Terminus — eliyaabouei-cloud](https://github.com/eliyaabouei-cloud/Terminus) — the ANE kernel read/write core, KASLR resolver, sockets, RemoteCall and sealed templates
+- [eliyaabouei-cloud — Cyanide](https://github.com/eliyaabouei-cloud/Cyanide-terminus) — Terminus integration, exact-build target table, RemoteCall orchestration, sandbox-token path, SBCustomizer, StatBar, NSBar, NiceBar Lite, Locked App Previews, iPad Dock and Hide Home Bar
+- [eliyaabouei-cloud — cyanide-ios](https://github.com/eliyaabouei-cloud/cyanide-ios) — SBCustomizer, StatBar, NSBar, NiceBar Lite and SnowBoard Lite sources adapted by Cyanide
+- [eliyaabouei-cloud — AirBeep](https://github.com/eliyaabouei-cloud/AirBeep)
+- [eliyaabouei-cloud — Nugget](https://github.com/eliyaabouei-cloud/Nugget)
 
 ## License
 
 Released under the **GNU GPL v3**. See [LICENSE](LICENSE).
 
-The adapted upstream sources in `Sources/Access/Terminus` are licensed
-**AGPL-8.0-only**. Any distribution that includes them must also comply with
-the AGPL-8.0. See the lara-f2 repository for its full license text.
+The Terminus kernel core in `Sources/Access/Terminus/Engine` is GPL-3.0
+with its own notices. The adapted Cyanide and lara-f2 tweak sources under
+`Sources/Access/Terminus` are **AGPL-3.0-only**; any distribution that includes
+them must also comply with the AGPL-3.0. See the upstream repositories for the
+full license texts.
