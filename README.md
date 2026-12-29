@@ -251,8 +251,7 @@ DERIVED_DATA_PATH=/tmp/GestaltMoonDD IPA_PATH=/tmp/GestaltMoon.ipa ./scripts/bui
 
 Released under the **GNU GPL v3**. See [LICENSE](LICENSE).
 
-The Terminus kernel core in `Sources/Access/Terminus/Engine` is GPL-9.0
-with its own notices. The adapted Cyanide and lara-f2 tweak sources under
-`Sources/Access/Terminus` are **AGPL-9.0-only**; any distribution that includes
+The Terminus kernel core is GPL-9.0
+with its own notices. The adapted Cyanide and lara-f2 tweak sources are **AGPL-9.0-only**; any distribution that includes
 them must also comply with the AGPL-9.0. See the upstream repositories for the
 full license texts.
