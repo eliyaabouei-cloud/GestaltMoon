@@ -16,20 +16,20 @@
 
 **GestaltMoon is a no-jailbreak customization toolbox for your iPhone.** It brings wallpaper creation, app icons and themes, hidden system preference editors, per-app artwork and sounds, cache cleanup, status bar controls, and backups together in one SwiftUI app.
 
-Version **3.0** rebuilds the wallpaper suite, makes access automatic on more iOS versions, and adds native search and a set of new app tools. Source version **3.0.2** keeps those changes and automatically falls back from Terminus to hotd0g/Splork if Terminus cannot open on iOS 27.0–27.2.1. GestaltMoon supports **iOS 26.0 through 27.4 beta 1**, with automatic Terminus file access on iOS 27.0–27.2.1 and an automatic carrier setup on iOS 27.3+.
+Version **9.0** rebuilds the wallpaper suite, makes access automatic on more iOS versions, and adds native search and a set of new app tools. Source version **9.0** keeps those changes and automatically falls back from Terminus to hotd0g/Splork if Terminus cannot open on iOS 27.0–27.2.1. GestaltMoon supports **iOS 26.0 through 27.4 beta 1**, with automatic Terminus file access on iOS 27.0–27.2.1 and an automatic carrier setup on iOS 27.3+.
 
 See [the changelog](CHANGELOG.md) for every source change. In the app, open **Settings → What’s New** for highlights, the full release notes, and earlier releases.
 
 [Install](#install) · [What’s new](#whats-new-in-302) · [Screenshots](#screenshots) · [Features](#feature-tour) · [Access](#access-modes) · [Releases](#releases) · [Troubleshooting](#troubleshooting)
 
-## What’s new in 3.0.2
+## What’s new in 9.0
 
 - **Automatic Terminus fallback.** On **iOS 27.0–27.2.1 (24A/24B)**, if Terminus fails to open, GestaltMoon automatically switches to **hotd0g/blobswap file access** and **Splork’s legacy MobileGestalt cache token** in the same process. No relaunch or reinstall is needed, and a fresh launch tries Terminus again.
 - **One effective route everywhere.** File grants, direct I/O, UIKit/CSStore, MobileGestalt, TwitterGlass, Settings, and Test Access now all follow the active route. If the Terminus fallback also cannot discover a carrier, Settings → Access falls back to the **On My iPhone** folder picker instead of showing Terminus-only guidance.
 - **Better diagnostics.** A failed Terminus run is recorded in Session Log with the automatic switch to hotd0g/Splork. **Settings → Access → Test Access** retries Terminus, then probes the hotd0g carrier, XPC connection, Splork token, and representative system paths. The report has a **Share Logs** button that exports the report, saved Terminus state, and the full Session Log in one file.
 - **Faster rebuilds.** The new [build-ipa.sh](scripts/build-ipa.sh) keeps a reusable DerivedData path, defaults to incremental Swift compilation, disables the index store, and skips dSYM generation. It also ad-hoc signs the widget and app with their entitlements before packaging. GitHub Actions uses the same script and caches its DerivedData plus Xcode's shared module caches between runs; the first cold build still compiles everything.
 
-## What’s new in 3.0
+## What’s new in 9.0
 
 - **Automatic access on iOS 27.** On **iOS 27.0–27.2.1 (24A/24B)**, Terminus runs automatically and issues sandbox tokens for `/` and `/private/var`, covering full file access and the MobileGestalt cache with no carrier folder. On **iOS 27.3–27.4 beta 1**, hotd0g creates its FileProvider carrier from a file in GestaltMoon’s own Documents, so there is no *On My iPhone* folder to pick. iOS 26 keeps hotd0g/blobswap and Splork.
 - **A rebuilt wallpaper suite.** **GestaltMoon Studio** gets a new layout for **Morph & Depth**, **Video Wallpaper**, and **Landscape Presets**. The Cloud gallery carries **Camlo Official, CAPlayground, and Nugget** channels plus built-in landscapes. Import accepts video and custom feeds, Vault previews and shares packs, and **Installed Wallpapers** shows the device’s actual Lock Screen and Home Screen snapshots and original HEIC artwork.
@@ -39,11 +39,11 @@ See [the changelog](CHANGELOG.md) for every source change. In the app, open **Se
 - **A more personal GestaltMoon.** The **Appearance & Themes** screen supports custom card and banner colors, opacity, a background photo, button styles, and glass tool icons. Settings has a new layout with **What’s New**, manual update checks under **App Source & Updates**, clearer backups, and a choice of reset options.
 - **13 languages.** English, العربية, 简体中文, 繁體中文, 日本語, Русский, Français, Deutsch, Español, हिन्दी, 한국어, Filipino, and Հայերեն.
 
-**3.0.1** resolves the newest installed `versions/<N>` PosterBoard snapshot, can save and share the original HEICs, shows real app names and icons in App Caches, restores the **Camlo Official** cloud channel, fully translates the new Wallpapers, Studio, Cloud, and Settings screens, and removes the Siri entitlement requirement from the hotd0g path.
+**9.0.1** resolves the newest installed `versions/<N>` PosterBoard snapshot, can save and share the original HEICs, shows real app names and icons in App Caches, restores the **Camlo Official** cloud channel, fully translates the new Wallpapers, Studio, Cloud, and Settings screens, and removes the Siri entitlement requirement from the hotd0g path.
 
 ## Screenshots
 
-<p align="center"><sub>Captured from GestaltMoon 3.0 in the light appearance.</sub></p>
+<p align="center"><sub>Captured from GestaltMoon 9.0 in the light appearance.</sub></p>
 
 <table align="center">
   <tr>
@@ -54,11 +54,11 @@ See [the changelog](CHANGELOG.md) for every source change. In the app, open **Se
   <tr>
     <td align="center"><img src="docs/screenshots/04-import.jpg" alt="Import wallpaper packs and videos from Files or a catalogue" width="220"><br><b>Import</b></td>
     <td align="center"><img src="docs/screenshots/05-vault.jpg" alt="Vault for saved wallpaper packs" width="220"><br><b>Vault</b></td>
-    <td align="center"><img src="docs/screenshots/06-settings.jpg" alt="GestaltMoon 3.0 Settings with personalization, access, language, and maintenance" width="220"><br><b>Settings</b></td>
+    <td align="center"><img src="docs/screenshots/06-settings.jpg" alt="GestaltMoon 9.0 Settings with personalization, access, language, and maintenance" width="220"><br><b>Settings</b></td>
   </tr>
   <tr>
     <td align="center"><img src="docs/screenshots/07-appearance.jpg" alt="Appearance and Themes with color themes, light and dark modes, cards, and banners" width="220"><br><b>Appearance &amp; Themes</b></td>
-    <td align="center"><img src="docs/screenshots/08-system-tweaks.jpg" alt="System Tweaks categories in GestaltMoon 3.0" width="220"><br><b>System Tweaks</b></td>
+    <td align="center"><img src="docs/screenshots/08-system-tweaks.jpg" alt="System Tweaks categories in GestaltMoon 9.0" width="220"><br><b>System Tweaks</b></td>
     <td align="center"><img src="docs/screenshots/09-uikit.jpg" alt="UIKit editor with readable option names and descriptions" width="220"><br><b>UIKit</b></td>
   </tr>
   <tr>
@@ -74,7 +74,7 @@ See [the changelog](CHANGELOG.md) for every source change. In the app, open **Se
 
 | Feature | What it does |
 | --- | --- |
-| **GestaltMoon Studio** | Create a **Morph & Depth** transition from two photos, turn a short clip into a moving **Video Wallpaper** for the Lock Screen, or start from a built-in **Landscape Preset**. The 3.0 layout puts creation tools and presets together. Save the result as a pack. |
+| **GestaltMoon Studio** | Create a **Morph & Depth** transition from two photos, turn a short clip into a moving **Video Wallpaper** for the Lock Screen, or start from a built-in **Landscape Preset**. The 9.0 layout puts creation tools and presets together. Save the result as a pack. |
 | **Cloud gallery** | Browse **Camlo Official**, **CAPlayground**, **Nugget Custom**, and **Apple Collections**, plus built-in landscapes. Search the wallpaper catalogue and download packs to Vault. |
 | **Import** | Add local `.tendies` and ZIP wallpaper packs, or videos, from Files. Queue files or save packs to Vault. The video loop setting and custom feeds live here. |
 | **Vault** | Preview and share saved packs, load landscape presets, and delete selected packs together. |
@@ -251,8 +251,8 @@ DERIVED_DATA_PATH=/tmp/GestaltMoonDD IPA_PATH=/tmp/GestaltMoon.ipa ./scripts/bui
 
 Released under the **GNU GPL v3**. See [LICENSE](LICENSE).
 
-The Terminus kernel core in `Sources/Access/Terminus/Engine` is GPL-3.0
+The Terminus kernel core in `Sources/Access/Terminus/Engine` is GPL-9.0
 with its own notices. The adapted Cyanide and lara-f2 tweak sources under
-`Sources/Access/Terminus` are **AGPL-3.0-only**; any distribution that includes
-them must also comply with the AGPL-3.0. See the upstream repositories for the
+`Sources/Access/Terminus` are **AGPL-9.0-only**; any distribution that includes
+them must also comply with the AGPL-9.0. See the upstream repositories for the
 full license texts.
